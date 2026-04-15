@@ -1,0 +1,51 @@
+{
+  "name": "@noderail/mcp",
+  "version": "1.2.0",
+  "description": "NodeRail knowledge governance MCP server — read, search, and trust-evaluate versioned knowledge nodes",
+  "keywords": [
+    "mcp",
+    "knowledge-governance",
+    "provenance",
+    "lineage",
+    "trust",
+    "noderail",
+    "ai",
+    "model-context-protocol"
+  ],
+  "homepage": "https://noderail.org",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Noderail/noderail-mcp"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "start:http": "MCP_TRANSPORT=http node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "dev:http": "MCP_TRANSPORT=http tsx src/index.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.10.0",
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^11.0.0",
+    "express": "^4.21.0",
+    "glob": "^11.0.0",
+    "gray-matter": "^4.0.3",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/better-sqlite3": "^7.6.11",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  },
+  "mcpName": "io.github.Noderail/noderail"
+}

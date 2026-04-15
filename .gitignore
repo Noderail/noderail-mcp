@@ -1,0 +1,6 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.env
+.mcpregistry_registry_token
+.mcpregistry_github_token

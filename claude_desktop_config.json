@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "noderail": {
+      "command": "node",
+      "args": ["/Users/gaok/noderail-mcp/dist/index.js"],
+      "env": {
+        "NODERAIL_REPO_PATH": "/Users/gaok/noderail-repo",
+        "MCP_TRANSPORT": "stdio"
+      }
+    }
+  }
+}

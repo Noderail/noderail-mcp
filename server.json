@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Noderail/noderail",
+  "description": "Provenance and governance layer for AI-readable knowledge. NodeRail answers what AI should trust.",
+  "sourceUrl": "https://github.com/Noderail/noderail-mcp",
+  "version": "1.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@noderail/mcp",
+      "version": "1.1.0",
+      "runtimeHint": "node",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "NODERAIL_REPO_PATH",
+          "description": "Path to your local NodeRail repository",
+          "isRequired": true,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}
